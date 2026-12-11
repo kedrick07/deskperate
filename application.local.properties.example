@@ -1,0 +1,2 @@
+# Local demo settings only. Never put provider credentials in this file.
+payment.mode=mock

@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Deskperate: Run",
+      "type": "shell",
+      "command": "mvn",
+      "args": ["javafx:run"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Deskperate: Test",
+      "type": "shell",
+      "command": "mvn",
+      "args": ["test"],
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
